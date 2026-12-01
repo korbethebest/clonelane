@@ -57,7 +57,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.5.15",
 		"@types/node": "26.6.4",
-		"electron": "45.3.3",
+		"electron": "45.5.0",
 		"typescript": "~7.0.2"
 	}
 }
